@@ -1,0 +1,225 @@
+{
+  "admins": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password_hash": "1c1abac4a0902fc5a51d359fc54f8826:dfbc77e8405910a206fd7cb2322b120b81e02fae1a7df7aa44d71150bccbe3295011459028ca8f73bd9bc56c5cd837294cfe8770a2b89562f5f7a1df1d4a4080",
+      "created_at": "2026-05-25T04:39:27.439Z"
+    }
+  ],
+  "inventory_items": [
+    {
+      "id": 1,
+      "name": "Chicken Breast",
+      "quantity_in_stock": 48,
+      "unit": "kg",
+      "low_stock_limit": 10,
+      "created_at": "2026-05-25T04:39:27.460Z",
+      "updated_at": "2026-05-25T04:39:49.928Z"
+    },
+    {
+      "id": 2,
+      "name": "Tomatoes",
+      "quantity_in_stock": 30,
+      "unit": "kg",
+      "low_stock_limit": 5,
+      "created_at": "2026-05-25T04:39:27.460Z",
+      "updated_at": "2026-05-25T04:39:27.460Z"
+    },
+    {
+      "id": 3,
+      "name": "Pasta",
+      "quantity_in_stock": 40,
+      "unit": "kg",
+      "low_stock_limit": 8,
+      "created_at": "2026-05-25T04:39:27.460Z",
+      "updated_at": "2026-05-25T04:39:27.460Z"
+    },
+    {
+      "id": 4,
+      "name": "Mozzarella",
+      "quantity_in_stock": 20,
+      "unit": "kg",
+      "low_stock_limit": 5,
+      "created_at": "2026-05-25T04:39:27.460Z",
+      "updated_at": "2026-05-25T04:39:27.460Z"
+    },
+    {
+      "id": 5,
+      "name": "Coffee Beans",
+      "quantity_in_stock": 14,
+      "unit": "kg",
+      "low_stock_limit": 3,
+      "created_at": "2026-05-25T04:39:27.460Z",
+      "updated_at": "2026-05-25T04:39:49.928Z"
+    },
+    {
+      "id": 6,
+      "name": "Lettuce",
+      "quantity_in_stock": 4,
+      "unit": "kg",
+      "low_stock_limit": 5,
+      "created_at": "2026-05-25T04:39:27.460Z",
+      "updated_at": "2026-05-25T04:39:27.460Z"
+    }
+  ],
+  "menu_items": [
+    {
+      "id": 1,
+      "name": "Grilled Chicken",
+      "description": "Herb-marinated grilled chicken",
+      "price": 18.99,
+      "category": "Main Course",
+      "is_available": true,
+      "inventory_item_id": 1,
+      "updated_at": "2026-05-25T04:39:27.460Z",
+      "created_at": "2026-05-25T04:39:27.461Z"
+    },
+    {
+      "id": 2,
+      "name": "Margherita Pizza",
+      "description": "Classic pizza",
+      "price": 14.5,
+      "category": "Main Course",
+      "is_available": true,
+      "inventory_item_id": 4,
+      "updated_at": "2026-05-25T04:39:27.461Z",
+      "created_at": "2026-05-25T04:39:27.461Z"
+    },
+    {
+      "id": 3,
+      "name": "Pasta Alfredo",
+      "description": "Creamy fettuccine",
+      "price": 13.99,
+      "category": "Main Course",
+      "is_available": true,
+      "inventory_item_id": 3,
+      "updated_at": "2026-05-25T04:39:27.461Z",
+      "created_at": "2026-05-25T04:39:27.461Z"
+    },
+    {
+      "id": 4,
+      "name": "Caesar Salad",
+      "description": "Romaine lettuce salad",
+      "price": 9.99,
+      "category": "Appetizer",
+      "is_available": true,
+      "inventory_item_id": 6,
+      "updated_at": "2026-05-25T04:39:27.461Z",
+      "created_at": "2026-05-25T04:39:27.461Z"
+    },
+    {
+      "id": 5,
+      "name": "Espresso",
+      "description": "Single shot",
+      "price": 3.5,
+      "category": "Beverage",
+      "is_available": true,
+      "inventory_item_id": 5,
+      "updated_at": "2026-05-25T04:39:27.461Z",
+      "created_at": "2026-05-25T04:39:27.461Z"
+    },
+    {
+      "id": 6,
+      "name": "Tomato Soup",
+      "description": "Fresh tomato soup",
+      "price": 7.99,
+      "category": "Appetizer",
+      "is_available": true,
+      "inventory_item_id": 2,
+      "updated_at": "2026-05-25T04:39:27.461Z",
+      "created_at": "2026-05-25T04:39:27.461Z"
+    }
+  ],
+  "tables": [
+    {
+      "id": 1,
+      "table_number": 1,
+      "capacity": 2,
+      "status": "occupied",
+      "created_at": "2026-05-25T04:39:27.461Z",
+      "updated_at": "2026-05-25T04:39:49.929Z"
+    },
+    {
+      "id": 2,
+      "table_number": 2,
+      "capacity": 4,
+      "status": "reserved",
+      "created_at": "2026-05-25T04:39:27.461Z",
+      "updated_at": "2026-05-25T04:39:27.461Z"
+    },
+    {
+      "id": 3,
+      "table_number": 3,
+      "capacity": 4,
+      "status": "available",
+      "created_at": "2026-05-25T04:39:27.461Z",
+      "updated_at": "2026-05-25T04:39:27.461Z"
+    },
+    {
+      "id": 4,
+      "table_number": 4,
+      "capacity": 6,
+      "status": "available",
+      "created_at": "2026-05-25T04:39:27.461Z",
+      "updated_at": "2026-05-25T04:39:27.461Z"
+    },
+    {
+      "id": 5,
+      "table_number": 5,
+      "capacity": 8,
+      "status": "available",
+      "created_at": "2026-05-25T04:39:27.461Z",
+      "updated_at": "2026-05-25T04:39:27.461Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "customer_name": "John Smith",
+      "table_id": 1,
+      "total_price": 41.48,
+      "status": "pending",
+      "created_at": "2026-05-25T04:39:49.929Z",
+      "updated_at": "2026-05-25T04:39:49.929Z"
+    }
+  ],
+  "order_items": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "menu_item_id": 1,
+      "quantity": 2,
+      "price": 18.99
+    },
+    {
+      "id": 2,
+      "order_id": 1,
+      "menu_item_id": 5,
+      "quantity": 1,
+      "price": 3.5
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "customer_name": "Jane Doe",
+      "table_id": 2,
+      "date": "2026-05-26",
+      "time": "19:00",
+      "guests_count": 3,
+      "status": "confirmed",
+      "created_at": "2026-05-25T04:39:27.461Z",
+      "updated_at": "2026-05-25T04:39:27.461Z"
+    }
+  ],
+  "_counters": {
+    "admins": 1,
+    "inventory_items": 6,
+    "menu_items": 6,
+    "tables": 5,
+    "orders": 1,
+    "order_items": 2,
+    "reservations": 1
+  }
+}
